@@ -31,12 +31,16 @@ link_item() {
 }
 
 link_item ".config/nvim"
+link_item ".bashrc"
+link_item ".bash_profile"
+link_item ".inputrc"
+link_item ".config/bash"
 link_item ".config/starship.toml"
 link_item ".config/lazygit"
 link_item ".config/git"
+link_item ".config/tmux"
 link_item ".config/ghostty"
 link_item ".config/kitty"
 link_item ".config/alacritty"
 
 echo "done"
-

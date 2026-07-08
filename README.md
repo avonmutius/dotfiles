@@ -5,8 +5,10 @@ Easy first migration set from the Omarchy machine.
 ## What is included
 
 - Neovim / LazyVim: `.config/nvim`
+- Bash aliases/functions/startup: `.bashrc`, `.bash_profile`, `.inputrc`, `.config/bash`
 - Prompt: `.config/starship.toml`
 - Lazygit: `.config/lazygit`
+- Tmux: `.config/tmux`
 - Git defaults: `.config/git`
 - Terminals: `.config/ghostty`, `.config/kitty`, `.config/alacritty`
 
@@ -18,6 +20,12 @@ Install the useful base packages first:
 
 ```bash
 sudo pacman -S --needed - < packages-easy.txt
+```
+
+For the broader everyday CLI/QoL tools, use:
+
+```bash
+sudo pacman -S --needed - < packages-qol.txt
 ```
 
 Then link the configs:
@@ -37,4 +45,3 @@ gh auth login
 ```
 
 Neovim bootstraps Lazy on first launch. Open `nvim`, then run `:Lazy sync` if plugins do not install automatically.
-
